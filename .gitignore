@@ -2,7 +2,12 @@
 __pycache__/
 *.py[codz]
 *$py.class
+
 Experiment1/
+MicrogliaLdExperiments/
+powershell_cli_data.ps1
+.vscode/
+.python-version
 
 # C extensions
 *.so
